@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "bot_mc - AI Chat Resources",
+    "description": "Recursos del asistente bot_mc",
+    "uuid": "48c81f91-0be4-44ea-93b9-1dc3a2a5c0b0",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "eb4c8de5-85bb-45f9-963e-f18c5fcad906",
+      "version": [1, 0, 0]
+    }
+  ]
+}

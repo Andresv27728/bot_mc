@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "bot_mc - AI Chat",
+    "description": "Asistente de IA para Minecraft Bedrock",
+    "uuid": "9c9f8c3d-4f85-4cc1-9f01-21a4a4c2b3d1",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b5b99c52-c4b8-4a0e-a6f6-9b1b2ccbe7aa",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "d1bb4e74-8791-4d9f-bf58-3d87db59b2f4",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.13.0"
+    }
+  ]
+}
