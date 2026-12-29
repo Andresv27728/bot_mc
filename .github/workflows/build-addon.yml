@@ -1,0 +1,24 @@
+name: Build Bedrock addon
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Package mcaddon
+        run: |
+          mkdir -p build
+          (cd behavior_pack && zip -qr ../build/bot_mc_behavior.mcpack .)
+          (cd resource_pack && zip -qr ../build/bot_mc_resources.mcpack .)
+          zip -q build/bot_mc.mcaddon build/bot_mc_behavior.mcpack build/bot_mc_resources.mcpack
+      - name: Upload addon artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: bot_mc-mcaddon
+          path: build/bot_mc.mcaddon
