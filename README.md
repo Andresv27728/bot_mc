@@ -46,3 +46,13 @@ La respuesta esperada es JSON con esta forma:
 ## Seguridad
 
 La API usada no requiere una clave en esta versión, por lo que no hay secretos dentro del addon. Si más adelante la API requiere una clave, no se debe poner dentro de `main.js` ni subirla al repositorio.
+
+## Aviso de actualización
+
+El addon guarda la versión instalada en una propiedad del mundo. Cuando se instala una versión diferente, el jugador recibe en el chat un aviso como:
+
+```text
+¡bot_mc se actualizó correctamente a la versión 1.0.1!
+```
+
+Aternos no permite que un addon descargue y reemplace sus propios archivos desde GitHub al reiniciar. Por eso la actualización automática completa no puede ejecutarse dentro de Aternos. GitHub sí genera automáticamente el nuevo `.mcaddon`; después hay que subirlo a Aternos y reiniciar el servidor.
